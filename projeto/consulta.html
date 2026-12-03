@@ -1,0 +1,46 @@
+<!--#USAR ESTE CABEÇALHO EM TODOS ARQUIVOS CSS E HTML
+Descricao: Situação de Aprendizagem 02 - Introdução básica ao HTML e CSS
+nome_arquivo: consulta.html
+nome_exercicio: Situação de Aprendizagem 02 - Introdução básica ao HTML e CSS
+nome_aluno: Icaro Henrique Meniti Caron
+email_aluno: menitiicaro@gmail.com
+turma: WEBI-ISWO28-A
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta</title>
+    <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+    <nav>
+        <a href="perfil.html">Perfil</a> |
+        <a href="consulta.html">Consulta</a> |
+        <a href="index.html">Sair</a>
+    </nav>
+
+    <h1>Peças em produção</h1>
+
+    <label for="pesquisa">Pesquisar:</label>   <!-- texto do campo de pesquisa -->
+    <input type="text" id="pesquisa">          <!-- campo onde a pessoa digita para filtrar -->
+
+    <table id="tabela">               <!-- tabela; o id serve para o JavaScript encontrar ela -->
+        <tr>                          <!-- tr = uma linha da tabela -->
+            <th>ID</th>               <!-- th = título da coluna -->
+            <th>Peça</th>
+            <th>Etapa</th>
+            <th>Quantidade</th>
+        </tr>
+        <tr><td>1</td><td>Tampa Lateral</td><td>Corte</td><td>50</td></tr>        <!-- td = célula com dado -->
+        <tr><td>2</td><td>Suporte Base</td><td>Corte</td><td>30</td></tr>
+        <tr><td>3</td><td>Painel Frontal</td><td>Montagem</td><td>100</td></tr>
+        <tr><td>4</td><td>Carcaça Principal</td><td>Acabamento</td><td>80</td></tr>
+        <tr><td>5</td><td>Conector USB</td><td>Pronto</td><td>200</td></tr>
+    </table>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+/*#USAR ESTE CABEÇALHO EM TODOS ARQUIVOS CSS E HTML
+Descricao: Situação de Aprendizagem 02 - Introdução básica ao HTML e CSS
+nome_arquivo: styles.css
+nome_exercicio: Situação de Aprendizagem 02 - Introdução básica ao HTML e CSS
+nome_aluno: Icaro Henrique Meniti Caron
+email_aluno: menitiicaro@gmail.com
+turma: WEBI-ISWO28-A
+*/
+
+body {                                /* estilo geral da página */
+    font-family: Arial, sans-serif;   /* tipo de letra */
+    max-width: 600px;                 /* largura máxima do conteúdo */
+    margin: 30px auto;                /* 30px em cima/embaixo; auto centraliza na tela */
+    padding: 0 15px;                  /* espaço nas laterais (ajuda no celular) */
+}
+
+h1 {                                  /* estilo dos títulos */
+    color: #0d6efd;                   /* cor azul */
+}
+
+table {                               /* estilo da tabela */
+    width: 100%;                      /* ocupa toda a largura */
+    margin-top: 15px;                 /* espaço acima da tabela */
+    border-collapse: collapse;        /* junta as bordas das células */
+}
+
+th, td {                              /* estilo dos títulos e células */
+    text-align: left;                 /* texto alinhado à esquerda */
+    padding: 8px;                     /* espaço dentro de cada célula */
+}
+
+#erro {                               /* o # indica um id */
+    color: red;                       /* mensagem de erro em vermelho */
+}
